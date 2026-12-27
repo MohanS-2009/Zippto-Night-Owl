@@ -14,7 +14,7 @@
 
 | Deliverable | Link |
 |---|---|
-| Interactive Dashboard | [Open Looker Studio Dashboard]([https://datastudio.google.com/reporting/bbdf5626-21ea-4d7d-b2a7-8dd345ce0666](https://datastudio.google.com/reporting/bbdf5626-21ea-4d7d-b2a7-8dd345ce0666)) |
+| Interactive Dashboard | [Open Looker Studio Dashboard]([https://datastudio.google.com/reporting/bbdf5626-21ea-4d7d-b2a7-8dd345ce0666) |
 | Complete Analytics Report | [View Google Docs Report](https://docs.google.com/document/d/1K6XqsABArc-vhx5DyFwPID-J46Qjo4lRjhHoI-zkIlA/edit?usp=sharing) |
 | Source Code and SQL Queries | Available in this GitHub repository |
 | CFO Executive Memo | Available in the `Report/` folder |
