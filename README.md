@@ -279,7 +279,7 @@ For the full business analysis, calculations, interpretation and management reco
 
 - [Complete Analytics Report – Google Docs](https://docs.google.com/document/d/1K6XqsABArc-vhx5DyFwPID-J46Qjo4lRjhHoI-zkIlA/edit?usp=sharing)
 - [Interactive Dashboard – Looker Studio](https://datastudio.google.com/reporting/bbdf5626-21ea-4d7d-b2a7-8dd345ce0666)
-- [CFO Executive Memo](Report/Zippto_Night_Owl_CFO_Memo_Executive_Decision.pdf)
+- [CFO Executive Memo](https://docs.google.com/document/d/11Owm2QY0cpcLVrz0oa1CLCibbAXtX2fg1kDJuW570Nk/edit?usp=sharing)
 
 ## 👨‍💻 Project Information
 
